@@ -1,7 +1,7 @@
 {
-    "name": "my-database",
+    "name": "Dictionarry-German",
     "version": "1.0.0",
-    "description": "My custom Arr configurations",
+    "description": "German Custom Formats",
     "arr_types": ["radarr", "sonarr"],
 
     "dependencies": {
